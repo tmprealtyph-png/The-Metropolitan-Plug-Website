@@ -3,39 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Metropolitan Plug | Real Estate Marketing</title>
-  <meta name="facebook-domain-verification" content="0226tixb5kntu5amj6n3k5v4pgqbzy" />
+    <title>TMP Realty | System Deployment</title>
+    <meta name="facebook-domain-verification" content="0226tixb5kntu5amj6n3k5v4pgqbzy" />
     <style>
-        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 20px; color: #1a1a1a; background-color: #f4f7f6; }
-        .container { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); border: 1px solid #e1e8ed; }
-        h1 { color: #1a202c; border-bottom: 3px solid #3182ce; padding-bottom: 15px; font-size: 1.5em; text-transform: uppercase; letter-spacing: 1px; }
-        h3 { color: #2d3748; margin-top: 30px; }
-        ul { color: #4a5568; }
-        footer { margin-top: 60px; padding-top: 25px; border-top: 1px solid #edf2f7; font-size: 0.85em; color: #718096; }
-        .legal-row { margin-bottom: 8px; }
-        .label { font-weight: 700; color: #2d3748; display: inline-block; width: 140px; }
-        .privacy-link { margin-top: 25px; display: inline-block; color: #3182ce; text-decoration: none; font-weight: 600; border: 1px solid #3182ce; padding: 8px 16px; border-radius: 6px; transition: 0.2s; }
-        .privacy-link:hover { background-color: #3182ce; color: white; }
+        :root {
+            --bg: #0a0a0b;
+            --accent: #3182ce;
+            --text: #e2e8f0;
+            --muted: #718096;
+        }
+        body { 
+            background-color: var(--bg); 
+            color: var(--text); 
+            font-family: 'Inter', -apple-system, sans-serif; 
+            display: flex; 
+            flex-direction: column; 
+            min-height: 100vh; 
+            margin: 0; 
+            justify-content: center;
+            align-items: center;
+        }
+        .container { max-width: 600px; width: 90%; text-align: center; padding: 40px; }
+        
+        .status-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            background: rgba(49, 130, 206, 0.1);
+            border: 1px solid var(--accent);
+            color: var(--accent);
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        h1 { font-size: 2rem; letter-spacing: -1px; margin-bottom: 10px; }
+        p { color: var(--muted); margin-bottom: 30px; font-size: 1.1rem; }
+
+        .loading-bar {
+            width: 100%;
+            height: 4px;
+            background: #1a202c;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 40px;
+        }
+        .loading-progress {
+            width: 75%;
+            height: 100%;
+            background: var(--accent);
+            box-shadow: 0 0 15px var(--accent);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0.6; }
+            50% { opacity: 1; }
+            100% { opacity: 0.6; }
+        }
+
+        .privacy-link { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+
+        footer { 
+            margin-top: 50px; 
+            padding-top: 30px; 
+            border-top: 1px solid #1a202c; 
+            text-align: left; 
+            font-size: 0.75rem; 
+            color: var(--muted);
+            width: 100%;
+        }
+        .legal-row { margin-bottom: 5px; }
+        .label { font-weight: 700; color: #a0aec0; display: inline-block; width: 120px; }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>THEMETROPOLITANPLUG REAL ESTATE MARKETING</h1>
-        <p>A technical real estate brokerage and marketing firm dedicated to the National Capital Region. We utilize automated infrastructure and data-driven insights to connect premium properties with high-intent investors.</p>
+        <div class="status-badge">System Deployment in Progress</div>
+        <h1>THE METROPOLITAN PLUG</h1>
+        <p>Hardening our digital property infrastructure and lead-capture pipelines. Our full property portal is currently undergoing final verification.</p>
         
-        <h3>Our Core Focus</h3>
-        <ul>
-            <li>Real Estate Sales, Leasing, and Intermediation</li>
-            <li>Digital Lead Management & Specialized Campaigns</li>
-            <li>Property Technology Integration</li>
-        </ul>
+        <div class="loading-bar">
+            <div class="loading-progress"></div>
+        </div>
 
-        <a href="https://docs.google.com/document/d/e/2PACX-1vQsn2eEcJBACPLSSmto4-x6yCqtO6za9wmZQoICXOHkyHSVzOlr3k4PhA7gN-mVDxmMRU70b_YTVwkN/pub" target="_blank" class="privacy-link">Review Privacy Policy & Data Handling</a>
+        <a href="https://docs.google.com/document/d/e/2PACX-1vQsn2eEcJBACPLSSmto4-x6yCqtO6za9wmZQoICXOHkyHSVzOlr3k4PhA7gN-mVDxmMRU70b_YTVwkN/pub" target="_blank" class="privacy-link">Review Privacy & Data Handling Procedures →</a>
 
         <footer>
             <div class="legal-row"><span class="label">Legal Entity:</span> THEMETROPOLITANPLUG REAL ESTATE MARKETING</div>
-            <div class="legal-row"><span class="label">Office Address:</span> Unit 7 Wilson Square, 199 Wilson St. Cor. P.Guevarra St., Brgy Little Baguio, San Juan City, Metro Manila</div>
-            <div class="legal-row"><span class="label">DTI Reg. No:</span> 8107838</div>
+            <div class="legal-row"><span class="label">Address:</span> Unit 7 Wilson Square, 199 Wilson St. Cor. P.Guevarra St., Brgy Little Baguio, San Juan City, Metro Manila</div>
             <div class="legal-row"><span class="label">PRC License:</span> 0002028 (Real Estate Salesperson)</div>
             <div class="legal-row"><span class="label">Contact:</span> cole@themetropolitanplug.com</div>
         </footer>
